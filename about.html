@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JEMARS</title>
+    <link rel="icon" type="image/svg+xml" href="android-chrome-512x512.png">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+  </head>
+  <body class="bg-white text-slate-900 dark:bg-slate-900 dark:text-slate-100">
+    <header
+      class="sticky top-0 z-50 bg-white/95 dark:bg-slate-900/95 backdrop-blur border-b border-gray-200 dark:border-slate-700"
+    >
+      <div
+        class="flex items-center justify-between px-6 "
+      >
+        <a href="index.html" class="text-xl font-bold text-slate-900 pl-4 md:pl-10"><img src="image (2).png" class="w-45 h-auto"></a>
+        <nav
+          class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600 dark:text-slate-300 pr-20"
+        >
+          <a href="index.html" class="transition-colors hover:text-violet-700"
+            >Home</a
+          >
+          <a href="about.html" aria-current="page" class="font-semibold text-violet-800 underline decoration-2 underline-offset-8 transition-colors hover:text-violet-700"
+            >About</a
+          >
+          <a href="blog.html" class="transition-colors hover:text-violet-700"
+            >Blog</a>
+          <a href="index.html#services" class="transition-colors hover:text-violet-700"
+            >Services</a
+          >
+          <a href="contact.html" class="hover:text-violet-700 transition-colors"
+            >Contacts</a
+          >
+        </nav>
+        <button
+          id="theme-toggle"
+          class="p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors"
+          aria-label="Toggle dark mode"
+        >
+          <span class="dark:hidden">🌙</span>
+          <span class="hidden dark:inline">☀️</span>
+        </button>
+        <button
+          id="hamburger"
+          aria-controls="mobile-menu"
+          aria-expanded="false"
+          class="md:hidden cursor-pointer text-2xl text-slate-700 dark:text-slate-300 transition-colors hover:text-violet-700 focus:outline-none"
+          aria-label="Toggle menu"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden bg-white dark:bg-slate-800 border-t border-violet-100 dark:border-slate-700"
+      >
+        <nav
+          class="flex flex-col px-6 py-4 gap-4 text-sm font-medium text-slate-600 dark:text-slate-300"
+        >
+          <a href="index.html" class="transition-colors hover:text-violet-700"
+            >Home</a
+          >
+          <a href="about.html" aria-current="page" class="font-semibold text-violet-800 underline decoration-2 underline-offset-4 transition-colors hover:text-violet-700"
+            >About</a
+          >
+          <a href="blog.html" class="transition-colors hover:text-violet-700"
+            >Blog</a
+          >
+          <a href="index.html#services" class="transition-colors hover:text-violet-700"
+            >Services</a
+          >
+          <a href="contact.html" class="hover:text-violet-700 transition-colors"
+            >Contacts</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <!-- About Hero -->
+    <section
+      class="brand-hero-about dark:bg-slate-900 py-20 px-6 text-violet-950 dark:text-white text-center"
+    >
+      <h1 class="text-4xl md:text-5xl font-extrabold mb-4 dark:text-white">
+        About Jemars Studio
+      </h1>
+      <p class="text-slate-600 dark:text-slate-300 max-w-xl mx-auto">
+        We are a small team with big ideas.
+      </p>
+    </section>
+
+    <!-- Mission (2-column on md+) -->
+    <section class="py-20 px-6 bg-white dark:bg-slate-900">
+      <div
+        class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center"
+      >
+        <div>
+          <h2 class="text-3xl font-bold mb-4 dark:text-white">Our Mission</h2>
+          <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+            We believe great design should be accessible to every ambitious
+            brand. Our mission is to bridge the gap between beautiful design and
+            technical excellence.
+          </p>
+        </div>
+        <div class="bg-slate-100 dark:bg-slate-800 rounded-xl p-12 text-center text-slate-400">
+          <span class="text-6xl">🏢</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Grid -->
+    <section id="contact" class="py-20 px-6 bg-slate-50 dark:bg-slate-900">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-12 dark:text-white">Meet the Team</h2>
+        <div class="grid grid-cols-2 max-w-3xl mx-auto gap-4 sm:gap-8 mb-12">
+          <div class="bg-white dark:bg-slate-800 p-4 sm:p-8 rounded-xl text-center shadow-sm">
+            <div
+              class="w-16 h-16 bg-emerald-100 rounded-full mx-auto mb-4 flex items-center justify-center text-2xl"
+            >
+              👤
+            </div>
+            <h3 class="font-bold dark:text-white">Ibrahim Saheed</h3>
+            <p class="text-sm text-slate-500 dark:text-slate-400">Lead Developer</p>
+          </div>
+
+          <div class="bg-white dark:bg-slate-800 p-4 sm:p-8 rounded-xl text-center shadow-sm">
+            <div
+              class="w-16 h-16 bg-emerald-100 rounded-full mx-auto mb-4 flex items-center justify-center text-2xl"
+            >
+              👤
+            </div>
+            <h3 class="font-bold dark:text-white">Akinpelu Mokram</h3>
+            <p class="text-sm text-slate-500 dark:text-slate-400">Co. Lead Developer</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="bg-white dark:bg-slate-800 p-8 rounded-xl text-center shadow-sm">
+            <div
+              class="w-16 h-16 bg-violet-100 rounded-full mx-auto mb-4 flex items-center justify-center text-2xl"
+            >
+              👤
+            </div>
+            <h3 class="font-bold dark:text-white">Salimon Ridwan</h3>
+            <p class="text-sm text-slate-500 dark:text-slate-400">Creative Director</p>
+          </div>
+
+          <div class="bg-white dark:bg-slate-800 p-8 rounded-xl text-center shadow-sm">
+            <div
+              class="w-16 h-16 bg-emerald-100 rounded-full mx-auto mb-4 flex items-center justify-center text-2xl"
+            >
+              👤
+            </div>
+            <h3 class="font-bold dark:text-white">Emmanuel</h3>
+            <p class="text-sm text-slate-500 dark:text-slate-400">Marketing Strategist Developer</p>
+          </div>
+          <div class="bg-white dark:bg-slate-800 p-8 rounded-xl text-center shadow-sm">
+            <div
+              class="w-16 h-16 bg-amber-100 rounded-full mx-auto mb-4 flex items-center justify-center text-2xl"
+            >
+              👤
+            </div>
+            <h3 class="font-bold dark:text-white">Oguntoye Juwon</h3>
+            <p class="text-sm text-slate-500 dark:text-slate-400">Brand Strategist</p>
+          </div>
+        </div>
+      </div>
+
+      <script type="module" src="/src/main.js"></script>
+    </section>
+  </body>
+</html>

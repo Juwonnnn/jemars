@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="android-chrome-512x512.png">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+    <title>JEMARS</title>
+</head>
+<body class="bg-violet-50 dark:bg-slate-900 text-slate-900 dark:text-slate-100">
+    <header
+      class="sticky top-0 z-50 bg-white/95 dark:bg-slate-900/95 backdrop-blur border-b border-violet-100 dark:border-slate-700"
+    >
+      <div
+        class="flex items-center justify-between px-6"
+      >
+        <a href="index.html" class="text-xl font-bold text-slate-900 pl-4 md:pl-10"><img src="image (2).png" class="w-45"></a>
+
+        <nav
+          class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600 dark:text-slate-300 pr-20"
+        >
+          <a href="index.html" class="transition-colors hover:text-violet-700"
+            >Home</a
+          >
+          <a href="about.html" class="transition-colors hover:text-violet-700"
+            >About</a>
+<a href="blog.html" aria-current="page" class="font-semibold text-violet-800 underline decoration-2 underline-offset-8 transition-colors hover:text-violet-700"
+            >Blog</a>
+          <a href="index.html#services" class="hover:text-violet-700 transition-colors duration-500"
+            >Services</a
+          >
+          <a href="contact.html" class="hover:text-violet-700 transition-colors"
+            >Contacts</a
+          >
+        </nav>
+        <button
+          id="theme-toggle"
+          class="p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors"
+          aria-label="Toggle dark mode"
+        >
+          <span class="dark:hidden">🌙</span>
+          <span class="hidden dark:inline">☀️</span>
+        </button>
+        <button
+          id="hamburger"
+          aria-controls="mobile-menu"
+          aria-expanded="false"
+          class="md:hidden cursor-pointer text-2xl text-slate-700 dark:text-slate-300 transition-colors hover:text-violet-700 focus:outline-none"
+          aria-label="Toggle menu"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden bg-white dark:bg-slate-800 border-t border-violet-100 dark:border-slate-700"
+      >
+        <nav
+          class="flex flex-col px-6 py-4 gap-4 text-sm font-medium text-slate-600 dark:text-slate-300"
+        >
+          <a href="index.html" class="transition-colors hover:text-violet-700"
+            >Home</a
+          >
+          <a href="about.html" class="transition-colors hover:text-violet-700"
+            >About</a
+          >
+          <a href="blog.html" aria-current="page" class="font-semibold text-violet-800 underline decoration-2 underline-offset-4 transition-colors hover:text-violet-700"
+            >Blog</a
+          >
+          <a href="#services" class="hover:text-violet-700 transition-colors"
+            >Services</a
+          >
+          <a href="contact.html" class="hover:text-violet-700 transition-colors"
+            >Contacts</a
+          >
+        </nav>
+      </div>
+    </header>
+    <main class="max-w-6xl mx-auto px-6 py-16">
+        <header class="text-center mb-16">
+            <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight text-violet-950 dark:text-white mb-4">The Jemars Blog</h1>
+            <p class="text-lg text-slate-500 dark:text-slate-400 max-w-xl mx-auto leadin-relaxed">Thoughts on design, development, and building better websites.</p>
+        </header>
+
+        <div class="grid grid-cols-1 items-stretch gap-8 md:grid-cols-2 lg:grid-cols-3">
+          <a href="blog-post.html" class="block h-full group">
+            <article class="flex h-full flex-col rounded-xl border border-violet-100 dark:border-slate-700 bg-white dark:bg-slate-800 p-6 transition-all duration-200 group-hover:-translate-y-1 group-hover:border-violet-200 group-hover:shadow-lg">
+              <p class="mb-2 text-sm font-semibold uppercase tracking-wide text-violet-700">Design</p>
+              <h2 class="mb-3 text-xl font-bold leading-snug text-slate-900 dark:text-white transition-colors group-hover:text-violet-700">Why Typography Matters More Than You Think</h2>
+              <p class="mb-4 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-400">Good typography is invisible. Bad typography is everywhere. Here is how to get it right.</p>
+              <p class="text-xs text-slate-400">Alex Rivera &middot; 5 min read</p>
+            </article>
+          </a>
+
+          <a href="blog-post2.html" class="block h-full group">
+            <article class="flex h-full flex-col rounded-xl border border-violet-100 dark:border-slate-700 bg-white dark:bg-slate-800 p-6 transition-all duration-200 group-hover:-translate-y-1 group-hover:border-violet-200 group-hover:shadow-lg">
+              <p class="mb-2 text-sm font-semibold uppercase tracking-wide text-violet-700">Development</p>
+              <h2 class="mb-3 text-xl font-bold leading-snug text-slate-900 dark:text-white transition-colors group-hover:text-violet-700">The Future of Artificial Intelligence in Everyday Web Development</h2>
+              <p class="mb-4 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-400">Artificial intelligence is changing how we write code, build layouts, and solve problems.</p>
+              <p class="text-xs text-slate-400">Chidinma Okafor &middot; 4 min read</p>
+            </article>
+          </a>
+
+          <a href="blog-post3.html" class="block h-full group">
+            <article class="flex h-full flex-col rounded-xl border border-violet-100 dark:border-slate-700 bg-white dark:bg-slate-800 p-6 transition-all duration-200 group-hover:-translate-y-1 group-hover:border-violet-200 group-hover:shadow-lg">
+              <p class="mb-2 text-sm font-semibold uppercase tracking-wide text-violet-700">Branding</p>
+              <h2 class="mb-3 text-xl font-bold leading-snug text-slate-900 dark:text-white transition-colors group-hover:text-violet-700">Building a Memorable Brand Identity</h2>
+              <p class="mb-4 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-400">A clear brand identity helps people recognize your business and understand what makes it unique.</p>
+              <p class="text-xs text-slate-400">Marcus Vance &middot; 5 min read</p>
+            </article>
+          </a>
+
+          <a href="blog-post4.html" class="block h-full group">
+            <article class="flex h-full flex-col rounded-xl border border-violet-100 dark:border-slate-700 bg-white dark:bg-slate-800 p-6 transition-all duration-200 group-hover:-translate-y-1 group-hover:border-violet-200 group-hover:shadow-lg">
+              <p class="mb-2 text-sm font-semibold uppercase tracking-wide text-violet-700">Process</p>
+              <h2 class="mb-3 text-xl font-bold leading-snug text-slate-900 dark:text-white transition-colors group-hover:text-violet-700">A Simple Process for Building Better Websites</h2>
+              <p class="mb-4 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-400">A clear process helps turn an idea into a useful, polished website—one step at a time.</p>
+              <p class="text-xs text-slate-400">Elena Rostova &middot; 4 min read</p>
+            </article>
+          </a>
+
+          <a href="blog-post5.html" class="block h-full group">
+            <article class="flex h-full flex-col rounded-xl border border-violet-100 dark:border-slate-700 bg-white dark:bg-slate-800 p-6 transition-all duration-200 group-hover:-translate-y-1 group-hover:border-violet-200 group-hover:shadow-lg">
+              <p class="mb-2 text-sm font-semibold uppercase tracking-wide text-violet-700">Strategy</p>
+              <h2 class="mb-3 text-xl font-bold leading-snug text-slate-900 dark:text-white transition-colors group-hover:text-violet-700">Building a Strategy That Works</h2>
+              <p class="mb-4 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-400">Set clear goals, understand your audience, and make a focused plan to move your business forward.</p>
+              <p class="text-xs text-slate-400">David Chen &middot; 4 min read</p>
+            </article>
+          </a>
+
+          <a href="blog-post6.html" class="block h-full group">
+            <article class="flex h-full flex-col rounded-xl border border-violet-100 dark:border-slate-700 bg-white dark:bg-slate-800 p-6 transition-all duration-200 group-hover:-translate-y-1 group-hover:border-violet-200 group-hover:shadow-lg">
+              <p class="mb-2 text-sm font-semibold uppercase tracking-wide text-violet-700">Tools</p>
+              <h2 class="mb-3 text-xl font-bold leading-snug text-slate-900 dark:text-white transition-colors group-hover:text-violet-700">Choosing the Right Tools for Your Web Project</h2>
+              <p class="mb-4 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-400">The right tools make web projects easier to build, test, and maintain.</p>
+              <p class="text-xs text-slate-400">Tunde Bakare &middot; 4 min read</p>
+            </article>
+          </a>
+        </div>
+    </main>
+        <script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="android-chrome-512x512.png">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JEMARS</title>
+  </head>
+  <body class="bg-white text-slate-900 dark:bg-slate-900 dark:text-slate-100">
+    <header
+      class="sticky top-0 z-50 bg-white/95 dark:bg-slate-900/95 backdrop-blur border-b border-gray-200 dark:border-slate-700"
+    >
+      <div
+        class="flex justify-between items-center  px-6"
+      >
+        <a href="index.html" class="text-xl font-bold text-slate-900 pl-4 md:pl-10"><img src="image (2).png" class="w-45"></a>
+        <nav
+          class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600 dark:text-slate-300 pr-20"
+        >
+          <a href="index.html" aria-current="page" class="font-semibold text-violet-800 underline decoration-2 underline-offset-8 transition-colors hover:text-violet-700"
+            >Home</a
+          >
+          <a href="about.html" class="transition-colors hover:text-violet-700"
+            >About</a
+          >
+          <a href="blog.html" class="transition-colors hover:text-violet-700"
+            >Blog</a>
+          <a href="#services" class="hover:text-violet-700 transition-colors duration-500"
+            >Services</a
+          >
+          <a href="contact.html" class="hover:text-violet-700 transition-colors"
+            >Contacts</a
+          >
+          <button
+          id="theme-toggle"
+          class="p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors"
+          aria-label="Toggle dark mode"
+        >
+          <span class="dark:hidden">🌙</span>
+          <span class="hidden dark:inline">☀️</span>
+        </button>
+        </nav>
+        
+        <button
+          id="hamburger"
+          aria-controls="mobile-menu"
+          aria-expanded="false"
+          class="md:hidden cursor-pointer text-2xl text-slate-700 dark:text-slate-300 transition-colors hover:text-violet-700 focus:outline-none"
+          aria-label="Toggle menu"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden bg-white dark:bg-slate-800 border-t border-violet-100 dark:border-slate-700"
+      >
+        <nav
+          class="flex flex-col px-6 py-4 gap-4 text-sm font-medium text-slate-600 dark:text-slate-300"
+        >
+          <a href="index.html" aria-current="page" class="font-semibold text-violet-800 underline decoration-2 underline-offset-4 transition-colors hover:text-violet-700"
+            >Home</a
+          >
+          <a href="about.html" class="transition-colors hover:text-violet-700"
+            >About</a
+          >
+          <a href="blog.html" class="transition-colors hover:text-violet-700"
+            >Blog</a
+          >
+          <a href="#services" class="hover:text-violet-700 transition-colors"
+            >Services</a
+          >
+          <a href="contact.html" class="hover:text-violet-700 transition-colors"
+            >Contacts</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <section
+      class="brand-hero dark:bg-slate-900 min-h-screen flex items-center justify-center text-violet-950 dark:text-white px-[5%] py-[60px]"
+    >
+      <div class="max-w-3xl text-center">
+        <h1
+          class="text-5xl md:text-6xl font-extrabold tracking-tight leading-tight mb-6 dark:text-white"
+        >
+          We Build Digital Experiences
+        </h1>
+        <p class="text-lg md:text-xl text-slate-600 dark:text-slate-300 mb-10 max-w-xl mx-auto">
+          Nexus Studio crafts modern websites for ambitious brands.
+        </p>
+        <a
+          href="#"
+          class="btn btn-lg btn-primary"
+        >
+          Start a Project
+        </a>
+      </div>
+    </section>
+
+    <section id="services" class="py-20 px-6 bg-white dark:bg-slate-900">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-4 dark:text-white">What We Do</h2>
+        <p class="text-slate-600 dark:text-slate-400 text-center max-w-xl mx-auto mb-12">
+          We help ambitious brands build modern digital experiences.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="card card-hover">
+            <div class="text-3xl mb-4">🎨</div>
+            <h3 class="card-title">Web Design</h3>
+            <p class="card-body">
+              Beautiful, responsive interfaces designed for conversion.
+            </p>
+          </div>
+
+          <div class="card card-hover">
+            <div class="text-3xl mb-4">⚙️</div>
+            <h3 class="card-title">Development</h3>
+            <p class="card-body">
+              Robust front-end and back-end solutions built to scale.
+            </p>
+          </div>
+
+          <div class="card card-hover">
+            <div class="text-3xl mb-4">✨</div>
+            <h3 class="card-title">Branding</h3>
+            <p class="card-body">
+              Memorable identities that tell your story.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 px-6 bg-slate-50 dark:bg-slate-900">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-12 dark:text-white">What Clients Say</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="bg-white dark:bg-slate-800 p-8 rounded-xl shadow-sm">
+            <p class="text-slate-600 dark:text-slate-400 italic mb-4">
+              "Nexus transformed our online presence."
+            </p>
+            <p class="text-sm font-semibold text-slate-900 dark:text-white">
+              Sarah K. -Startup Founder
+            </p>
+          </div>
+
+          <div class="bg-white dark:bg-slate-800 p-8 rounded-xl shadow-sm">
+            <p class="text-slate-600 dark:text-slate-400 italic mb-4">
+              "Fast, professional and pixel-peerfect."
+            </p>
+            <p class="text-sm font-semibold text-slate-900 dark:text-white">
+              James L. - Products Manager
+            </p>
+          </div>
+
+          <div class="bg-white dark:bg-slate-800 p-8 rounded-xl shadow-sm">
+            <p class="text-slate-600 dark:text-slate-400 italic mb-4">
+              "The best agency we've worked with."
+            </p>
+            <p class="text-sm font-semibold text-slate-900 dark:text-white">
+              Amara O. - Marketing Lead
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
